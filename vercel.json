@@ -1,6 +1,8 @@
 {
   "version": 2,
   "framework": null,
+  "outputDirectory": "public",
+  "buildCommand": "npm run build",
   "functions": {
     "api/index.php": {
       "runtime": "vercel-php@0.7.3"
@@ -8,7 +10,7 @@
   },
   "routes": [
     {
-      "src": "/(manifest.json|favicon.svg|favicon.ico|robots.txt|sw.js)",
+      "src": "/(build/.*|manifest.json|favicon.svg|favicon.ico|robots.txt|sw.js)",
       "dest": "/public/$1"
     },
     {
