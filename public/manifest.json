@@ -1,0 +1,48 @@
+{
+  "name": "SIMPES - Sistem Informasi Manajemen Pesantren",
+  "short_name": "SIMPES",
+  "description": "Sistem Informasi Manajemen Pesantren Terpadu (Multi-Tenant SaaS)",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16 192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kasir POS Kantin",
+      "short_name": "POS",
+      "description": "Buka Kasir Kantin Touch Screen",
+      "url": "/pos",
+      "icons": [{ "src": "/favicon.svg", "sizes": "64x64", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Presensi Sholat Asrama",
+      "short_name": "Sholat",
+      "description": "Presensi Sholat Fardhu Santri",
+      "url": "/musyrif/sholat",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    },
+    {
+      "name": "Scanner Pos Gerbang",
+      "short_name": "Gerbang",
+      "description": "Scanner QR Surat Jalan Santri",
+      "url": "/gate",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    },
+    {
+      "name": "Portal Wali Santri",
+      "short_name": "Portal",
+      "description": "Portal Pantau Saldo & Izin Santri",
+      "url": "/portal",
+      "icons": [{ "src": "/favicon.ico", "sizes": "64x64" }]
+    }
+  ]
+}
