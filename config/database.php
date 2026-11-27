@@ -64,6 +64,24 @@ return [
             ]) : [],
         ],
 
+        'tidb' => [
+            'driver' => 'mysql',
+            'host' => env('TIDB_HOST', 'gateway01.ap-northeast-1.prod.aws.tidbcloud.com'),
+            'port' => env('TIDB_PORT', '4000'),
+            'database' => env('TIDB_DATABASE', 'test'),
+            'username' => env('TIDB_USERNAME', '3vGqHvWDPcGsxQN.root'),
+            'password' => env('TIDB_PASSWORD', 'ZAb57VFsEypq2hlV'),
+            'charset' => 'utf8mb4',
+            'collation' => 'utf8mb4_unicode_ci',
+            'prefix' => '',
+            'strict' => true,
+            'engine' => null,
+            'options' => extension_loaded('pdo_mysql') ? [
+                \PDO::MYSQL_ATTR_SSL_CA => true,
+                \PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false,
+            ] : [],
+        ],
+
         'mariadb' => [
             'driver' => 'mariadb',
             'url' => env('DB_URL'),
